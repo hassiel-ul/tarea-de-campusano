@@ -1,0 +1,31 @@
+NOMBRE: Ana
+MATRÍCULA: 20234567
+CORREO: ana@test.com
+TELÉFONO: 5551234567
+------------------------------
+NOMBRE: Ana
+MATRÍCULA: 20234567
+CORREO: ana@test.com
+TELÉFONO: 5551234567
+------------------------------
+NOMBRE: Ana
+MATRÍCULA: 20234567
+CORREO: ana@test.com
+TELÉFONO: 5551234567
+------------------------------
+
+NOMBRE: emil
+MATRÍCULA: 2029
+CORREO: colkdos
+TELÉFONO: 18822837
+------------------------------
+NOMBRE: lmd
+MATRÍCULA: dlmfe
+CORREO: mldmf
+TELÉFONO: ldmf
+------------------------------
+NOMBRE: kmd
+MATRÍCULA: ,smds
+CORREO: smdls
+TELÉFONO: sd,ls
+------------------------------
